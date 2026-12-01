@@ -57,7 +57,7 @@ composer install
 
 ## Development installation
 
-Use `yarn` to install the development tools. Next, use `gulp --production` to compile the resources.
+Use `yarn` to install the development tools, then `yarn build` to compile the LESS sources in `src/resources/assets/less` into `src/public/css` (each sheet plain and `.min.css`).
 
 ## Enqueue for Controller
 
